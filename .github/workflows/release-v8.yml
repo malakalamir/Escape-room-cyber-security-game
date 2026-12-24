@@ -1,8 +1,8 @@
-name: Publish V8.1
+name: Publish V8.1.1
 on:
   push:
     branches: [main]
-    paths: ['docs/releases/v8.1.0.md']
+    paths: ['docs/releases/v8.1.1.md']
 permissions:
   contents: read
 jobs:
@@ -27,18 +27,18 @@ jobs:
       - run: npm run build
       - name: Package the standalone game and local launcher
         run: |
-          zip -q Crime-in-the-Sky-V8.1.zip dist/index.html backend/*.py launch.py "Start game.cmd" README.md docs/*.md docs/*.png THIRD_PARTY.txt
-          unzip -t Crime-in-the-Sky-V8.1.zip
+          zip -q Crime-in-the-Sky-V8.1.1.zip dist/index.html backend/*.py launch.py "Start game.cmd" README.md docs/*.md docs/*.png THIRD_PARTY.txt
+          unzip -t Crime-in-the-Sky-V8.1.1.zip
           cp dist/index.html Crime-in-the-Sky.html
-          sha256sum Crime-in-the-Sky-V8.1.zip Crime-in-the-Sky.html > SHA256SUMS.txt
+          sha256sum Crime-in-the-Sky-V8.1.1.zip Crime-in-the-Sky.html > SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
         with:
           name: release-files
           path: |
-            Crime-in-the-Sky-V8.1.zip
+            Crime-in-the-Sky-V8.1.1.zip
             Crime-in-the-Sky.html
             SHA256SUMS.txt
-            docs/releases/v8.1.0.md
+            docs/releases/v8.1.1.md
   publish:
     needs: build
     runs-on: ubuntu-latest
@@ -54,5 +54,5 @@ jobs:
       - name: Publish the tested version
         run: |
           sha256sum -c SHA256SUMS.txt
-          gh release create v8.1.0 Crime-in-the-Sky-V8.1.zip Crime-in-the-Sky.html SHA256SUMS.txt --target "$GITHUB_SHA" --title "Crime in the Sky 8.1.0 | Superhero rescue" --notes-file docs/releases/v8.1.0.md
-          gh release view v8.1.0 --json url,assets
+          gh release create v8.1.1 Crime-in-the-Sky-V8.1.1.zip Crime-in-the-Sky.html SHA256SUMS.txt --target "$GITHUB_SHA" --title "Crime in the Sky 8.1.1 | Rescue reward" --notes-file docs/releases/v8.1.1.md
+          gh release view v8.1.1 --json url,assets

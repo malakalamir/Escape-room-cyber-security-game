@@ -17,7 +17,7 @@ if __name__ == "__main__":
         )
     warnings.simplefilter("error", getpass.GetPassWarning)
     print(
-        "This checks https://www.google.com/ with Google Safe Browsing before opening V8.1."
+        "This checks https://www.google.com/ with Google Safe Browsing before opening V8.1.1."
     )
     try:
         HOST_KEY = getpass.getpass("Paste API key (hidden), then press Enter: ").strip()
@@ -25,7 +25,7 @@ if __name__ == "__main__":
         raise SystemExit("Open this file from Windows CMD to hide the key.")
     if not HOST_KEY or not HOST_KEY.isascii() or any(c.isspace() for c in HOST_KEY):
         raise SystemExit("Invalid input. Copy only the API key, then retry.")
-    print("Checking connection (V8.1)...", flush=True)
+    print("Checking connection (V8.1.1)...", flush=True)
     server.api_key = HOST_KEY
     try:
         lookup("https://www.google.com/", HOST_KEY)

@@ -35,7 +35,7 @@ function Radar() {
     </svg>
   );
 }
-export function Center({ player, back, guest, session, rescued }) {
+export function Center({ player, back, guest, session }) {
   const [status, notify] = useState(
       connected ? "Live checks enabled" : "Offline mode",
     ),
@@ -69,7 +69,7 @@ export function Center({ player, back, guest, session, rescued }) {
     <div className="hub7">
       <div className="banner7">
         <Radar />
-        <small>{rescued ? "★ RESCUE COMPLETE" : "FIELD TRAINING"} / 8.1</small>
+        <small>★ RESCUE COMPLETE / 8.1.1</small>
         <h2>Investigation Center</h2>
         <p>
           Inspect a suspicious link or message, or test your instincts in nine
@@ -109,7 +109,7 @@ export function Center({ player, back, guest, session, rescued }) {
         <Scanner notify={notify} key={mode} mode={mode} />
       )}
       <div className="line7 foot7">
-        <button onClick={back}>← {rescued ? "Hero files" : "Main menu"}</button>
+        <button onClick={back}>← Hero files</button>
         <span>
           {temp
             ? "Progress lasts until exit or refresh."

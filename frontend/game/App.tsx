@@ -182,20 +182,19 @@ export default function App() {
           )}
         </nav>
       </header>
-      {page === "prize" ? (
+      {page === "prize" && done && player ? (
         <Center
-          player={player?.name || "Guest"}
-          guest={!player || player === guest}
+          player={player.name}
+          guest={player === guest}
           session={session}
-          back={() => go(player ? "roster" : "home")}
-          rescued={done}
+          back={() => go("roster")}
         />
       ) : page === "home" ? (
         <>
           <section className="cover">
             <Skyline />
             <div className="covertext">
-              <small className="tag">CYBERSECURITY EDITION / 8.1</small>
+              <small className="tag">CYBERSECURITY EDITION / 8.1.1</small>
               <h1>
                 Crime in
                 <br />
@@ -208,9 +207,6 @@ export default function App() {
               </p>
               <div className="actions">
                 <button onClick={() => enter(guest)}>Play story →</button>
-                <button className="secondary" onClick={() => go("prize")}>
-                  Try scanner
-                </button>
               </div>
             </div>
           </section>
@@ -342,9 +338,7 @@ export default function App() {
                 knows Mary Jane. Open the notebook to read the clues again.
               </p>
               <p>
-                Choose Try scanner to inspect a link without playing first. The
-                three sample buttons replace the text in the box. Press Scan to
-                check what’s there.
+                Complete the rescue to unlock your reward.
               </p>
               <p>
                 Local profiles save rescue progress in this browser. Guest
