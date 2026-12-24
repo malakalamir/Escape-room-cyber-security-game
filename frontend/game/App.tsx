@@ -194,7 +194,7 @@ export default function App() {
           <section className="cover">
             <Skyline />
             <div className="covertext">
-              <small className="tag">CYBERSECURITY EDITION / 8.1.1</small>
+              <small className="tag">CYBERSECURITY EDITION</small>
               <h1>
                 Crime in
                 <br />

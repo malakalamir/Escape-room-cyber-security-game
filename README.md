@@ -1,6 +1,6 @@
 # Crime in the Sky
 
-**[Play the browser demo](https://malakalamir.github.io/Escape-room-cyber-security-game/)** · [Download V8.1.1](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/tag/v8.1.1) · [Source and tests](docs/DEVELOPMENT.md)
+**[Play the browser demo](https://malakalamir.github.io/Escape-room-cyber-security-game/)** · [Download the game](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/latest) · [Source and tests](docs/DEVELOPMENT.md)
 
 A balcony gives way. Four witnesses saw what happened. Which superhero will recognize the person in danger?
 
@@ -26,7 +26,7 @@ To inspect your own address, paste it and press **Scan URL** directly. The sampl
 
 ## Run locally
 
-The [live demo](https://malakalamir.github.io/Escape-room-cyber-security-game/) and [downloadable HTML](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/download/v8.1.1/Crime-in-the-Sky.html) run local checks only. For the optional Google lookup, download the **Crime-in-the-Sky-V8.1.1.zip** release asset.
+The [live demo](https://malakalamir.github.io/Escape-room-cyber-security-game/) and [downloadable HTML](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/latest/download/Crime-in-the-Sky.html) run local checks only. For the optional Google lookup, download the **Crime-in-the-Sky.zip** release asset.
 
 **Already have the built game?** Extract the download and open `dist/index.html`. You can play, inspect links, decode QR images, review messages and complete the challenges without an account or API key. A source checkout needs the build step below.
 
@@ -73,7 +73,7 @@ Google Safe Browsing can flag a legitimate site or miss a dangerous one. Local r
 
 ## Project history
 
-The original [Python desktop prototype](https://github.com/malakalamir/Escape-room-cyber-security-game/tree/9cdfff1178182bae219d365e9d0cde9134bba490) used Tkinter and images from a local Downloads folder. Version 8.1 restores the original superhero portraits and story in a self-contained build. Python now handles only the optional reputation check.
+The original [Python desktop prototype](https://github.com/malakalamir/Escape-room-cyber-security-game/tree/9cdfff1178182bae219d365e9d0cde9134bba490) used Tkinter and images from a local Downloads folder. The browser game restores the original superhero portraits and story in a self-contained build. Python now handles only the optional reputation check.
 
 See [third-party notices](THIRD_PARTY.txt) for the bundled libraries.
 

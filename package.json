@@ -1,6 +1,5 @@
 {
   "name": "crime-in-the-sky",
-  "version": "8.1.1",
   "private": true,
   "type": "module",
   "description": "A browser rescue game and phishing awareness lab.",

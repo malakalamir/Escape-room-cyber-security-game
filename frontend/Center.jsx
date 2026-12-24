@@ -69,7 +69,7 @@ export function Center({ player, back, guest, session }) {
     <div className="hub7">
       <div className="banner7">
         <Radar />
-        <small>★ RESCUE COMPLETE / 8.1.1</small>
+        <small>★ RESCUE COMPLETE</small>
         <h2>Investigation Center</h2>
         <p>
           Inspect a suspicious link or message, or test your instincts in nine
