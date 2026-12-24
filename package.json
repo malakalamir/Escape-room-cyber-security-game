@@ -1,0 +1,26 @@
+{
+  "name": "crime-in-the-sky",
+  "version": "8.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A browser rescue game and phishing awareness lab.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "tsc --noEmit",
+    "format": "prettier --write frontend tests/*.mjs scripts/*.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "jsqr": "1.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3",
+    "prettier": "3.8.1",
+    "qrcode": "1.5.4"
+  }
+}

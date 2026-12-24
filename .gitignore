@@ -1,0 +1,17 @@
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.sqlite*
+*.log
+*.zip
+*.bundle
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
