@@ -1,6 +1,6 @@
 # Crime in the Sky
 
-**[Play the browser demo](https://crime-in-the-sky-malak.graciousfable16.chatgpt.site)** · [Download V8](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/tag/v8.0.0) · [Source and tests](docs/DEVELOPMENT.md)
+**[Download the browser demo](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/download/v8.0.0/Crime-in-the-Sky.html)** · [Download V8](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/tag/v8.0.0) · [Source and tests](docs/DEVELOPMENT.md)
 
 A balcony gives way. Four witnesses saw what happened. Which member of the rescue crew has the equipment to reach Nia?
 
@@ -26,7 +26,7 @@ To inspect your own address, paste it and press **Scan URL** directly. The sampl
 
 ## Run locally
 
-The public demo runs local checks only. For the optional Google lookup, download the **Crime-in-the-Sky-V8.zip** release asset.
+Open the downloaded HTML file in your browser to play and run local checks. For the optional Google lookup, download the **Crime-in-the-Sky-V8.zip** release asset.
 
 **Already have the built game?** Extract the download and open `dist/index.html`. You can play, inspect links, decode QR images, review messages and complete the challenges without an account or API key. A source checkout needs the build step below.
 
