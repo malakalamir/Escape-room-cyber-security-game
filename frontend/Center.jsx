@@ -69,7 +69,7 @@ export function Center({ player, back, guest, session, rescued }) {
     <div className="hub7">
       <div className="banner7">
         <Radar />
-        <small>{rescued ? "★ RESCUE COMPLETE" : "FIELD TRAINING"} / 08</small>
+        <small>{rescued ? "★ RESCUE COMPLETE" : "FIELD TRAINING"} / 8.1</small>
         <h2>Investigation Center</h2>
         <p>
           Inspect a suspicious link or message, or test your instincts in nine

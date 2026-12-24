@@ -5,7 +5,7 @@
 | Change | Start here |
 | --- | --- |
 | Home screen, navigation and story | [App.tsx](../frontend/game/App.tsx) |
-| Rescue equipment, dialogue and emblems | [cast.ts](../frontend/game/cast.ts) |
+| Superpowers, dialogue and portraits | [cast.ts](../frontend/game/cast.ts) |
 | Animated scene | [Rescue.tsx](../frontend/game/Rescue.tsx) |
 | Local profile storage | [local.ts](../frontend/game/local.ts) |
 | URL and message rules, privacy exclusions, verdict priority | [analysis.js](../frontend/scanner/analysis.js) |

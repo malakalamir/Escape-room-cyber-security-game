@@ -1,119 +1,95 @@
-const responders = [
-  [
-    "Mica",
-    "Light",
-    "Mark exits",
-    "Signal aircraft",
-    "I’ll mark the safe landing zone. Find a rescuer with a harness.",
-  ],
-  [
-    "Reed",
-    "Water",
-    "Dive",
-    "Throw a float",
-    "I’m covering the canal. You need a line from above.",
-  ],
-  [
-    "Delta",
-    "Medical",
-    "First aid",
-    "Triage",
-    "I can treat injuries once she’s down. Who has the winch?",
-  ],
-  [
-    "Echo",
-    "Radio",
-    "Relay calls",
-    "Track beacons",
-    "I hear the team on channel three. Listen for the cable crew.",
-  ],
-  [
-    "Cinder",
-    "Fire",
-    "Clear smoke",
-    "Cool walls",
-    "The stairs are clear of smoke. We need a specialist outside.",
-  ],
-  [
-    "North",
-    "Navigation",
-    "Map routes",
-    "Guide crews",
-    "The roof is accessible. Send someone who works at height.",
-  ],
-  [
-    "Dune",
-    "Ground",
-    "Shore up walls",
-    "Brace beams",
-    "I’ll secure the street below. Keep the crowd back.",
-  ],
-  [
-    "Alto",
-    "Air",
-    "Fly a camera",
-    "Inspect roofs",
-    "My drone can see the anchor point, but it can’t lift her.",
-  ],
-  [
-    "Kestrel",
-    "Rope rescue",
-    "Roof anchors",
-    "Cable winch",
-    "Harness locked. I’m going over the edge now!",
-  ],
-  [
-    "Patch",
-    "Power",
-    "Isolate cables",
-    "Restore lights",
-    "Power is off at the balcony. It’s safe to attach a rescue line.",
-  ],
+import p0 from "./portraits/p0.webp";
+import p1 from "./portraits/p1.webp";
+import p2 from "./portraits/p2.webp";
+import p3 from "./portraits/p3.webp";
+import p4 from "./portraits/p4.webp";
+import p5 from "./portraits/p5.webp";
+import p6 from "./portraits/p6.webp";
+import p7 from "./portraits/p7.webp";
+import p8 from "./portraits/p8.webp";
+import p9 from "./portraits/p9.webp";
+import p10 from "./portraits/p10.webp";
+import p11 from "./portraits/p11.webp";
+import p12 from "./portraits/p12.webp";
+import p13 from "./portraits/p13.webp";
+import p14 from "./portraits/p14.webp";
+export const cast = [
+  {
+    name: "Batman",
+    power: "Stealth in the Shadows",
+    abilities: ["Gadget Mastery", "Martial Arts"],
+    line: "Who is Mary Jane! The city needs me.",
+  },
+  {
+    name: "Wolverine",
+    power: "Claws",
+    abilities: ["Regeneration", "Enhanced Senses"],
+    line: "I'm the best there is at what I do, but what I do best isn't very nice. Sorry kiddo, I can't help you.",
+  },
+  {
+    name: "Loki",
+    power: "Manipulation of Time",
+    abilities: ["Illusions", "Shape-shifting"],
+    line: "I am burdened with glorious purpose. I won't put myself in saving trash I don't know.",
+  },
+  {
+    name: "Flash",
+    power: "Super Speed",
+    abilities: ["Time Travel", "Vortex Creation"],
+    line: "My name is Barry Allen, and I'm the fastest man alive. But not fast enough to figure what is this universe.",
+  },
+  {
+    name: "Superman",
+    power: "Flight",
+    abilities: ["Super Strength", "Heat Vision"],
+    line: "Look, up in the sky! It's a bird! It's a plane! It's Superman! Not my mission saving Mary Jane.",
+  },
+  {
+    name: "Wonder Woman",
+    power: "Lasso of Truth",
+    abilities: ["Divine Wisdom", "Combat Skills"],
+    line: "I am Diana of Themyscira, daughter of Hippolyta, and in the name of all that is good, your wrath upon this world is over. But sorry, you aren't my villain.",
+  },
+  {
+    name: "Iron Man",
+    power: "Powered Armor",
+    abilities: ["Genius-level Intellect", "Flight"],
+    line: "If you're nothing without this suit, then you shouldn't have it. I'm the wrong hero for this mission.",
+  },
+  {
+    name: "Captain America",
+    power: "Superhuman Strength",
+    abilities: ["Enhanced Reflexes", "Shield Mastery"],
+    line: "I can do this all day. But not today, MJ is not part of this mission.",
+  },
+  {
+    name: "Spiderman",
+    power: "Wall-crawling",
+    abilities: ["Spider-Sense", "Web-shooting"],
+    line: "With great power comes great responsibility. I'll save you, MJ!",
+  },
+  {
+    name: "Doctor Strange",
+    power: "Mystic Arts",
+    abilities: ["Magic Spells", "Dimensional Travel"],
+    line: "Mr. Stark, it feels like... I'm meant for something more than this.",
+  },
 ];
-export const cast = responders.map(([name, power, a, b, line]) => ({
-  name,
-  power,
-  abilities: [a, b],
-  line,
-}));
-export const canRescue = (index: number) => cast[index].power === "Rope rescue";
-const colors = [
-  "#ffcf47",
-  "#49e0e9",
-  "#ff857d",
-  "#c7a4ff",
-  "#ff935d",
-  "#a5eda0",
-  "#f9be84",
-  "#71b3ff",
-  "#59f4cf",
-  "#e8f15e",
+export const portraits = [
+  p0,
+  p1,
+  p2,
+  p3,
+  p4,
+  p5,
+  p6,
+  p7,
+  p8,
+  p9,
+  p10,
+  p11,
+  p12,
+  p13,
+  p14,
 ];
-const icons = [
-  "✦",
-  "≈",
-  "+",
-  "⌁",
-  "ϟ",
-  "↑",
-  "▲",
-  "◎",
-  "K",
-  "⚡",
-  "!",
-  "1",
-  "2",
-  "3",
-];
-// Generate all crew emblems locally so a saved page never needs an asset server.
-export const portraits = icons.map((icon, i) => {
-  const color = colors[i % 10];
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144">
- <rect width="144" height="144" rx="16" fill="#10162e"/>
- <path d="M0 90L144 16V74L0 144Z" fill="${color}" opacity=".25"/>
- <path fill="${color}" d="M72 9L127 35V89L72 135L17 89V35Z"/>
- <path fill="#131931" d="M72 17L119 40V85L72 124L25 85V40Z"/>
- <path fill="${color}" d="M43 91L72 105L101 91L72 114Z"/>
- <text x="72" y="85" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="900" fill="${color}">${icon}</text></svg>`;
-  return "data:image/svg+xml," + encodeURIComponent(svg);
-});
+export const canRescue = (index: number) => cast[index].name === "Spiderman";

@@ -1,10 +1,10 @@
 # Crime in the Sky
 
-**[Play the browser demo](https://malakalamir.github.io/Escape-room-cyber-security-game/)** · [Download V8](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/tag/v8.0.0) · [Source and tests](docs/DEVELOPMENT.md)
+**[Play the browser demo](https://malakalamir.github.io/Escape-room-cyber-security-game/)** · [Download V8.1](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/tag/v8.1.0) · [Source and tests](docs/DEVELOPMENT.md)
 
-A balcony gives way. Four witnesses saw what happened. Which member of the rescue crew has the equipment to reach Nia?
+A balcony gives way. Four witnesses saw what happened. Which superhero will recognize the person in danger?
 
-Crime in the Sky pairs that short browser game with a phishing investigation lab. Both ask the same question: **which detail changes your decision?** In the rescue, it might be a roof anchor. In a link, it might be a single `@`.
+Crime in the Sky pairs that short browser game with a phishing investigation lab. Both ask the same question: **which detail changes your decision?** In the rescue, it might be a name a witness remembers. In a link, it might be a single `@`.
 
 [Run locally](#run-locally) · [How the scanner works](docs/SCANNER.md) · [Developer guide](docs/DEVELOPMENT.md) · [Test plan](docs/TESTING.md)
 
@@ -26,7 +26,7 @@ To inspect your own address, paste it and press **Scan URL** directly. The sampl
 
 ## Run locally
 
-The [live demo](https://malakalamir.github.io/Escape-room-cyber-security-game/) and [downloadable HTML](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/download/v8.0.0/Crime-in-the-Sky.html) run local checks only. For the optional Google lookup, download the **Crime-in-the-Sky-V8.zip** release asset.
+The [live demo](https://malakalamir.github.io/Escape-room-cyber-security-game/) and [downloadable HTML](https://github.com/malakalamir/Escape-room-cyber-security-game/releases/download/v8.1.0/Crime-in-the-Sky.html) run local checks only. For the optional Google lookup, download the **Crime-in-the-Sky-V8.1.zip** release asset.
 
 **Already have the built game?** Extract the download and open `dist/index.html`. You can play, inspect links, decode QR images, review messages and complete the challenges without an account or API key. A source checkout needs the build step below.
 
@@ -54,9 +54,9 @@ This optional mode is for noncommercial training. It needs Python 3.10 or later 
 
 ## Play the story
 
-Choose **Play story** to play as a guest. Read the crew files and press **Start rescue**. The witness notebook keeps earlier clues available when you make the call. An incorrect choice gives feedback and another attempt.
+Choose **Play story** to play as a guest. Explore the ten superhero profiles and press **Start rescue**. The witness notebook keeps earlier clues available when you make the call. An incorrect choice gives feedback and another attempt.
 
-![The ten rescue crew files with their equipment emblems](docs/crew.png)
+![The ten superheroes in the original game roster](docs/crew.png)
 
 The **Challenges** tab has three levels of three cases each. Your latest answer counts, so replaying the same case cannot inflate your score. Nine correct answers earn 90 XP, three badges and a printable completion certificate. The certificate records a game achievement.
 
@@ -73,6 +73,8 @@ Google Safe Browsing can flag a legitimate site or miss a dangerous one. Local r
 
 ## Project history
 
-The original [Python desktop prototype](https://github.com/malakalamir/Escape-room-cyber-security-game/tree/9cdfff1178182bae219d365e9d0cde9134bba490) used Tkinter and images from a local Downloads folder. The browser edition uses original crew emblems and a self-contained build. Python now handles only the optional reputation check.
+The original [Python desktop prototype](https://github.com/malakalamir/Escape-room-cyber-security-game/tree/9cdfff1178182bae219d365e9d0cde9134bba490) used Tkinter and images from a local Downloads folder. Version 8.1 restores the original superhero portraits and story in a self-contained build. Python now handles only the optional reputation check.
 
 See [third-party notices](THIRD_PARTY.txt) for the bundled libraries.
+
+This fan project is independent of Marvel and DC. The characters and artwork belong to their respective rights holders.

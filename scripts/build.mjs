@@ -7,6 +7,7 @@ const { outputFiles } = await build({
   entryPoints: ["frontend/main.tsx"],
   outdir: "dist",
   bundle: true,
+  loader: { ".webp": "dataurl" },
   minify: true,
   jsx: "automatic",
   write: false,

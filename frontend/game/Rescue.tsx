@@ -28,7 +28,7 @@ export function Rescue({ motion }: { motion: boolean }) {
       <svg
         viewBox="0 0 660 260"
         role="img"
-        aria-label="Kestrel descends on a cable, catches Nia and lifts her above the rooftops."
+        aria-label="Spider-Man swings down, catches Mary Jane and lifts her above the rooftops."
       >
         <defs>
           <linearGradient id="twilight" x2="0" y2="1">
@@ -90,24 +90,23 @@ export function Rescue({ motion }: { motion: boolean }) {
           />
           <path
             d="M-31 27L-49 17 -50 9M7 47L-7 52 -13 50"
-            stroke="#49dfbb"
+            stroke="#d62b39"
             fill="none"
             strokeWidth="9"
           />
           <path
             d="M-9 2L-22 -7 -4 -23"
             fill="none"
-            stroke="#49dfbb"
+            stroke="#bb2137"
             strokeWidth="10"
           />
-          <path d="M-14 1L7 -1 10 23 -7 22Z" fill="#49dfbb" strokeWidth="3" />
-          <circle r="12" cy="-10" fill="#49dfbb" strokeWidth="2" />
-          <rect x="-10" y="-15" width="22" height="9" rx="4" fill="#142343" />
+          <path d="M-14 1L7 -1 10 23 -7 22Z" fill="#e83640" strokeWidth="3" />
+          <circle r="12" cy="-10" fill="#e63742" strokeWidth="2" />
           <path
-            d="M-14 -17H14M-9 6L7 17M5 6L-7 19"
-            stroke="#ffd94b"
-            strokeWidth="4"
+            d="M-8 -13L3 -8Q-4 -3 -8 -13M11 -14L6 -8Q11 -6 11 -14"
+            fill="white"
           />
+          <path d="M-7 7L4 15M4 7L-7 15" strokeWidth="3" />
         </g>
         <g
           transform={
@@ -154,7 +153,7 @@ export function Rescue({ motion }: { motion: boolean }) {
         </g>
         <path
           d={"M" + (x + 6) + " " + (y + 7) + "l13 15 15 -3"}
-          stroke="#49dfbb"
+          stroke="#e7313b"
           strokeWidth="8"
           fill="none"
           strokeLinecap="round"

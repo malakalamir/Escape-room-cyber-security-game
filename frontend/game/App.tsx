@@ -1,9 +1,9 @@
 import { Rescue } from "./Rescue";
 const scenes = [
-  "Help! The balcony is breaking away!",
-  "Nia is hanging from the railing. We can’t reach her from the street.",
-  "There’s a steel anchor on the roof directly above her.",
-  "The rescue team needs a harness and a cable winch. Who carries both?",
+  "Help!",
+  "Someone destroyed the balcony that the girl was standing on.",
+  "Do you know that this girl used to go to school with me?",
+  "I heard that her name is Mary Jane.",
 ];
 import { useState, useRef } from "react";
 import { Skyline } from "./Art";
@@ -25,10 +25,10 @@ type Page =
   | "help";
 const guest = { name: "Guest", stars: 0 };
 const clues = [
-  "Balcony failure",
-  "Nia is out of reach",
-  "A roof anchor",
-  "Harness and winch required",
+  "A cry for help",
+  "The balcony was destroyed",
+  "A school friend recognised her",
+  "Her name is Mary Jane",
 ];
 function Notes({ through }: { through: number }) {
   return (
@@ -195,7 +195,7 @@ export default function App() {
           <section className="cover">
             <Skyline />
             <div className="covertext">
-              <small className="tag">CYBERSECURITY EDITION / 08</small>
+              <small className="tag">CYBERSECURITY EDITION / 8.1</small>
               <h1>
                 Crime in
                 <br />
@@ -338,9 +338,8 @@ export default function App() {
             <>
               <h2>How to play</h2>
               <p>
-                Choose Play story to hear four witnesses. Match their clues to a
-                crew member’s equipment. Open the notebook to read the clues
-                again.
+                Choose Play story to hear four witnesses. Look for the hero who
+                knows Mary Jane. Open the notebook to read the clues again.
               </p>
               <p>
                 Choose Try scanner to inspect a link without playing first. The
@@ -447,7 +446,7 @@ export default function App() {
             <>
               <h2>{selected.name}</h2>
               <div className="panel">
-                <img src={portraits[hero]} alt="" />
+                <img src={portraits[canRescue(hero) ? 14 : hero]} alt="" />
                 <b>{selected.line}</b>
               </div>
               {canRescue(hero) ? (
@@ -458,7 +457,9 @@ export default function App() {
                 <>
                   <button onClick={() => go("pick")}>Try another hero</button>
                   {tried.length >= 2 && (
-                    <p>Hint · Look for a hero who can rig a cable winch.</p>
+                    <p>
+                      Hint · Look for a hero who can climb walls and shoot webs.
+                    </p>
                   )}
                   <Notes through={3} />
                 </>
@@ -468,7 +469,7 @@ export default function App() {
           {page === "win" && (
             <>
               <small>★ RESCUE COMPLETE</small>
-              <h2>You saved Nia!</h2>
+              <h2>You saved MJ!</h2>
               <Rescue motion={motion} />
               <p>
                 {tried.length === 0

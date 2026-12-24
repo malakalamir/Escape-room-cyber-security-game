@@ -14,7 +14,7 @@ The tests check the hostname after user information, malformed input, excluded a
 | Select Disguised link and scan | The destination is divert.example. The report explains the text before the @ sign. |
 | Paste a domain, then click a sample | The sample replaces the text. Nothing leaves the browser until Scan. |
 | Choose Play story and follow the witnesses | The notebook contains four entries by the final call. |
-| Choose a responder without a winch, then try Kestrel | The game offers a retry, plays the rescue and opens the lab. |
+| Choose Batman, then try Spider-Man | The game offers a retry, plays the rescue and opens the lab. |
 | Answer all nine cases correctly | The score reaches 90 XP. Print preview shows the certificate. |
 | Load email and SMS examples | Each report names at least one clue. Neither requests a reputation lookup. |
 | Upload a QR image containing a fictional address | The text is visible before any lookup. No destination opens. |
